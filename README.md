@@ -1,36 +1,72 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Next.js + Prismic CMS + Tailwind CSS Mini Project
+
+A starter project demonstrating integration between Next.js, Prismic CMS, and Tailwind CSS.
+
+## Tech Stack
+
+- **Next.js 15** - React framework with App Router
+- **TypeScript** - Type-safe development
+- **Tailwind CSS** - Utility-first CSS framework
+- **Prismic CMS** - Headless content management system
 
 ## Getting Started
 
-First, run the development server:
+### 1. Install Dependencies
+
+```bash
+npm install
+```
+
+### 2. Set Up Prismic
+
+1. Create a free account at [prismic.io](https://prismic.io)
+2. Create a new repository
+3. Copy your repository name (from the URL: `https://your-repo-name.prismic.io`)
+4. Update `.env.local` with your repository name:
+
+```env
+NEXT_PUBLIC_PRISMIC_ENVIRONMENT=your-repo-name
+```
+
+### 3. Create Content in Prismic
+
+1. In your Prismic dashboard, go to **Custom Types**
+2. Create a new **Repeatable Type** called `page`
+3. Add a **UID** field (this is required for the demo)
+4. Save the Custom Type
+5. Go to **Documents** and create a new `page` document
+6. Set the UID to `home`
+7. Publish the document
+
+### 4. Run Development Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to see your app. Once Prismic is configured, you'll see the connection status and your content data.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+prismic-nextjs-app/
+├── app/
+│   ├── page.tsx          # Main page with Prismic integration
+│   ├── layout.tsx        # Root layout
+│   └── globals.css       # Global styles
+├── prismicio.ts          # Prismic client configuration
+├── .env.local            # Environment variables
+└── tailwind.config.ts    # Tailwind configuration
+```
 
 ## Learn More
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- [Next.js Documentation](https://nextjs.org/docs)
+- [Prismic Documentation](https://prismic.io/docs)
+- [Tailwind CSS Documentation](https://tailwindcss.com/docs)
 
 ## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new).
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Make sure to add your `NEXT_PUBLIC_PRISMIC_ENVIRONMENT` environment variable in the Vercel project settings.

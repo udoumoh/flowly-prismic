@@ -1,0 +1,72 @@
+[
+	{
+		"__TYPE__": "SharedSliceContent",
+		"variation": "default",
+		"primary": {
+			"heading": {
+				"__TYPE__": "FieldContent",
+				"value": "passage",
+				"type": "Text"
+			},
+			"cta_text": {
+				"__TYPE__": "FieldContent",
+				"value": "voyage",
+				"type": "Text"
+			},
+			"cta_link": {
+				"key": "53bf9985-36b8-4e9a-bca0-1be67e699c4a",
+				"__TYPE__": "LinkContent",
+				"value": {
+					"__TYPE__": "ExternalLink",
+					"url": "https://prismic.io",
+					"text": "seeing",
+					"variant": "Secondary"
+				}
+			},
+			"hero_image": {
+				"origin": {
+					"id": "main",
+					"url": "https://images.unsplash.com/photo-1493119508027-2b584f234d6c",
+					"width": 3424,
+					"height": 3424
+				},
+				"url": "https://images.unsplash.com/photo-1493119508027-2b584f234d6c",
+				"width": 3424,
+				"height": 3424,
+				"edit": {
+					"zoom": 1,
+					"crop": {
+						"x": 0,
+						"y": 0
+					},
+					"background": "transparent"
+				},
+				"alt": "statement",
+				"credits": null,
+				"__TYPE__": "ImageContent",
+				"thumbnails": {}
+			},
+			"subheading": {
+				"__TYPE__": "FieldContent",
+				"value": "arrangement",
+				"type": "Text"
+			},
+			"uptime": {
+				"__TYPE__": "FieldContent",
+				"value": "clock",
+				"type": "Text"
+			},
+			"number_of_users": {
+				"__TYPE__": "FieldContent",
+				"value": "our",
+				"type": "Text"
+			},
+			"support_hours": {
+				"__TYPE__": "FieldContent",
+				"value": "bent",
+				"type": "Text"
+			}
+		},
+		"items": []
+	}
+]
